@@ -5,4 +5,3 @@ __screenshots__/
 .vitest-attachments/
 *.log
 .DS_Store
-.claude/.last-check
