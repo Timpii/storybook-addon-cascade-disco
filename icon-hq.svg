@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Cascade disco</title>
+  <rect width="512" height="512" rx="112" fill="#a21caf"/>
+  <g fill="none" stroke="#ffffff" stroke-width="27.859" stroke-linecap="round">
+    <path d="M213.15 116.715V213.15"/>
+    <circle cx="213.15" cy="298.87" r="85.72"/>
+    <clipPath id="c"><circle cx="213.15" cy="298.87" r="85.72"/></clipPath>
+    <g clip-path="url(#c)"><path d="M181.005 191.72V406.02M245.295 191.72V406.02M106 266.725H320.3M106 331.015H320.3"/></g>
+    <path d="M352.445 116.715V170.29"/>
+    <circle cx="352.445" cy="202.435" r="32.145"/>
+    <path d="M320.3 202.435H384.59"/>
+  </g>
+</svg>
